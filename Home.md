@@ -1,5 +1,7 @@
 #Welcome to an Encryption Wiki
 
+![Encryption](http://bit.ly/1IYv7WD)
+
 ##The intent of this Wiki is to provide a consolidated overview of Crypto and EZ to use tools
 
 ##Cryptography Overview
@@ -60,14 +62,19 @@ Based on gnupg 2.0.28.
 
 ##[GPG Tutorial](https://gpgtools.tenderapp.com/kb/how-to/first-steps-where-do-i-start-where-do-i-begin-setup-gpgtools-create-a-new-key-your-first-encrypted-mail)
 
-##[GPG Services *READ*](https://en.wikipedia.org/wiki/GPGServices)
+##[Configure GPG Services](https://gpgtools.tenderapp.com/kb/gpgservices-faq)
 
-##WINDOWS
+#WINDOWS
+
+##Break Only in Emergencies - Windows Sucks
+
+##WINDOWS GPG
 
 ##[Gpg4Win](https://www.gpg4win.org/about.html)
 
 About Gpg4win
 Gpg4win (GNU Privacy Guard for Windows) is encryption software for files and emails.
+
 What is Gpg4win?
 Gpg4win enables users to securely transport emails and files with the help of encryption and digital signatures. Encryption protects the contents against an unwanted party reading it. Digital signatures make sure that it was not modified and comes from a specific sender.
 
