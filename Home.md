@@ -1,20 +1,44 @@
-#Welcome to the Encryption wiki!
+#Welcome to an Encryption Wiki
 
-##[Tor](https://www.torproject.org/projects/torbrowser.html.en)
+##The intent of this Wiki is to provide a consolidated overview of Crypto and EZ to use tools
+
+##Cryptography Overview
+
+Data that can be read and understood without any special measures is called plaintext or cleartext. The method of disguising plaintext in such a way as to hide its substance is called encryption. Encrypting plaintext results in unreadable gibberish called ciphertext. You use encryption to ensure that information is hidden from anyone for whom it is not intended, even those who can see the encrypted data. The process of reverting ciphertext to its original plaintext is called decryption.
+
+##Cryptography Extended Discussion [GNU] (https://gpgtools.tenderapp.com/kb/how-to/introduction-to-cryptography#p1)
+
+##[Tor](https://en.wikipedia.org/wiki/Tor_(anonymity_network))
 
 Overview
-The Tor network is a group of volunteer-operated servers that allows people to improve their privacy and security on the Internet. Tor's users employ this network by connecting through a series of virtual tunnels rather than making a direct connection, thus allowing both organizations and individuals to share information over public networks without compromising their privacy. Along the same line, Tor is an effective censorship circumvention tool, allowing its users to reach otherwise blocked destinations or content. Tor can also be used as a building block for software developers to create new communication tools with built-in privacy features.
+
+The Tor network is a group of volunteer-operated servers that allows people to improve their privacy and security on the Internet. Tor's users employ this network by connecting through a series of virtual tunnels rather than making a direct connection, thus allowing both organisations and individuals to share information over public networks without compromising their privacy. Along the same line, Tor is an effective censorship circumvention tool, allowing its users to reach otherwise blocked destinations or content. Tor can also be used as a building block for software developers to create new communication tools with built-in privacy features.
 
 Individuals use Tor to keep websites from tracking them and their family members, or to connect to news sites, instant messaging services, or the like when these are blocked by their local Internet providers. Tor's hidden services let users publish web sites and other services without needing to reveal the location of the site. Individuals also use Tor for socially sensitive communication: chat rooms and web forums for rape and abuse survivors, or people with illnesses.
 
 Journalists use Tor to communicate more safely with whistleblowers and dissidents. Non-governmental organisations (NGOs) use Tor to allow their workers to connect to their home website while they're in a foreign country, without notifying everybody nearby that they're working with that organisation.
 
+##[Tor Browser](https://www.torproject.org/projects/torbrowser.html.en)
+
+The Tor Browser lets you use Tor on Windows, Mac OS X, or Linux without needing to install any software. It can run off a USB flash drive, comes with a pre-configured web browser to protect your anonymity, and is self-contained (portable).
 
 ##[Tor Messenger](https://blog.torproject.org/blog/tor-messenger-beta-chat-over-tor-easily)
 
 If you are familiar with the TOR Project, currently the best way to navigate online without leaving trace, you will be glad to learn that it recently launched TOR Messenger. The cross-platform tool facilitates encrypted chats on a variety of networks like Facebook and Gchat. Lee recommended to run it with Jabber or Xmpp, which are “decentralized servers owned by privacy nonprofits that are more into keeping your data secure than giant corporations.”
 
-##BASIC ENCRYPTION TOOLS FOR EMAIL/FILES
+##Tor: Hidden Services Protocol
+
+Tor makes it possible for users to hide their locations while offering various kinds of services, such as web publishing or an instant messaging server. Using Tor "rendezvous points," other Tor users can connect to these hidden services, each without knowing the other's network identity.
+
+##[Configuring Hidden Services for Tor](https://www.torproject.org/docs/tor-hidden-service.html.en)
+
+##BASIC ENCRYPTION TOOLS FOR EMAIL/FILES/SERVICES
+
+##[GNU Privacy Guard](https://en.wikipedia.org/wiki/GNU_Privacy_Guard)
+
+GNU Privacy Guard (GnuPG or GPG) is a free software replacement for Symantec's PGP cryptographic software suite. GnuPG is compliant with RFC 4880, which is the IETF standards track specification of OpenPGP. Modern versions of PGP and Veridis' Filecrypt are interoperable with GnuPG and other OpenPGP-compliant systems.
+
+##[GPG TOOLS](https://gpgtools.org/gpgsuite.html)
 
 ##MAC
 
@@ -33,6 +57,10 @@ It allows you to encrypt/decrypt, sign/verify and import keys from text selectio
 MacGPG
 is the underlying power engine of our GPG Suite. If you're familiar with the command line use the raw power of it.
 Based on gnupg 2.0.28.
+
+##[GPG Tutorial](https://gpgtools.tenderapp.com/kb/how-to/first-steps-where-do-i-start-where-do-i-begin-setup-gpgtools-create-a-new-key-your-first-encrypted-mail)
+
+##[GPG Services *READ*](https://en.wikipedia.org/wiki/GPGServices)
 
 ##WINDOWS
 
