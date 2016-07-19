@@ -1,4 +1,4 @@
-#Welcome to an Encryption Wiki
+#Welcome to the Crypto Wars Encryption Wiki
 
 ![Encryption](http://bit.ly/1IYv7WD)
 
